@@ -1,22 +1,20 @@
-<title>Jo'vontae Thompson | IT Support Portfolio</title>
-<meta name="description" content="Portfolio of Jo'vontae Thompson, an aspiring IT professional focused on help desk, desktop support, and technical projects.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jo'vontae Thompson Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
 /* Vice City-inspired theme: midnight violet ground, hot pink and teal neon, a sunset-orange sun.
    Bold condensed display type for headings, clean sans for reading, mono for labels. */
 :root {
-  --bg: #0b1220;
-  --panel: #121d2e;
-  --line: #26364b;
-  --fg: #edf3fb;
-  --muted: #a7b5c8;
-  --accent: #67a8ff;
-  --teal: #72d6d0;
-  --sun: #9abaff;
-  --display: "DM Sans", system-ui, sans-serif;
-  --text: "DM Sans", system-ui, sans-serif;
+  --bg: #120820;
+  --panel: #1d0f2e;
+  --line: #3b1f55;
+  --fg: #fff1f8;
+  --muted: #bfa3d1;
+  --accent: #ff2e97;
+  --teal: #19d3da;
+  --sun: #ff8a3d;
+  --display: "Anton", "Arial Narrow", sans-serif;
+  --text: "Instrument Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   color-scheme: dark;
 }
@@ -59,7 +57,7 @@ header.top {
   letter-spacing: 0.02em;
   color: var(--fg);
   text-decoration: none;
-  text-shadow: none;
+  text-shadow: 0 0 10px rgba(255,46,151,0.7);
 }
 nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 nav a {
@@ -109,22 +107,22 @@ nav a:hover::after { width: 100%; }
 }
 h1 {
   font-family: var(--display);
-  font-weight: 700;
-  font-size: clamp(52px, 9vw, 104px);
+  font-weight: 400;
+  font-size: clamp(60px, 13vw, 140px);
   line-height: 0.92;
   letter-spacing: 0.01em;
-  text-transform: none;
+  text-transform: uppercase;
   margin: 0 0 24px;
   text-wrap: balance;
 }
 h1 span {
-  background: none;
+  background: linear-gradient(100deg, var(--sun) 0%, var(--accent) 45%, #ff7ad0 55%, var(--sun) 100%);
   background-size: 250% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: none;
-  animation: none;
+  filter: drop-shadow(0 0 12px rgba(255,46,151,0.55));
+  animation: shimmer 4s linear infinite, flicker 6s infinite;
 }
 @keyframes shimmer {
   from { background-position: 150% 0; }
@@ -152,7 +150,7 @@ h1 span {
   list-style: none;
 }
 .facts li {
-  background: var(--panel);
+  background: rgba(29,15,46,0.85);
   border: 1px solid var(--line);
   border-left: 3px solid var(--accent);
   border-radius: 10px;
@@ -174,13 +172,13 @@ section { padding: 56px 0 8px; border-top: 1px solid var(--line); }
 h2 {
   font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(30px, 4vw, 42px);
+  font-size: clamp(44px, 7vw, 66px);
   letter-spacing: 0.01em;
-  text-transform: none;
-  line-height: 1.15;
-  margin: 0 0 24px;
+  text-transform: uppercase;
+  line-height: 1;
+  margin: 0 0 28px;
   color: var(--fg);
-  text-shadow: none;
+  text-shadow: 0 0 18px rgba(255,46,151,0.45);
 }
 
 .timeline { list-style: none; margin: 0; padding: 0; }
@@ -211,7 +209,7 @@ h2 {
   gap: 16px;
 }
 .card {
-  background: var(--panel);
+  background: rgba(29,15,46,0.85);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 22px;
@@ -224,11 +222,11 @@ h2 {
 .card h3 {
   font-family: var(--display);
   font-size: 30px;
-  font-weight: 700;
-  text-transform: none;
-  letter-spacing: 0;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
   margin: 0;
-  line-height: 1.25;
+  line-height: 1.05;
 }
 .card p { margin: 0; color: var(--muted); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
@@ -237,7 +235,7 @@ h2 {
   font-size: 12px;
   padding: 3px 8px;
   border-radius: 6px;
-  background: #1b2a40;
+  background: #2a1240;
   color: var(--teal);
   border: 1px solid var(--line);
   transition: border-color 0.2s ease, color 0.2s ease;
@@ -246,7 +244,7 @@ h2 {
 .card:hover, .facts li:hover {
   transform: translateY(-3px);
   border-color: var(--accent);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 26px -4px rgba(255,46,151,0.6), 0 10px 30px -8px rgba(25,211,218,0.35);
 }
 
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 40px; margin: 0; padding: 0; }
@@ -257,7 +255,7 @@ h2 {
 /* Slice the Stack mini game */
 .game-intro { color: var(--muted); margin: 0 0 20px; }
 .game-box {
-  background: var(--panel);
+  background: rgba(29,15,46,0.85);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 16px;
@@ -285,7 +283,7 @@ h2 {
   aspect-ratio: 600 / 360;
   border-radius: 10px;
   border: 1px solid var(--line);
-  background: #09111d;
+  background: #0a0514;
   touch-action: none;
   cursor: crosshair;
 }
@@ -305,23 +303,13 @@ h2 {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  background: var(--panel);
+  background: rgba(29,15,46,0.85);
   border: 1px solid var(--teal);
   border-radius: 12px;
   padding: 12px 12px 12px 18px;
   max-width: 100%;
-  box-shadow: none;
+  box-shadow: 0 0 18px rgba(25,211,218,0.2);
 }
-.copy-row .email-link {
-  font-family: var(--mono);
-  font-size: 15px;
-  overflow-wrap: anywhere;
-  min-width: 0;
-  flex: 1 1 200px;
-  color: var(--fg);
-  text-decoration: none;
-}
-.copy-row .email-link:hover { color: var(--teal); }
 .copy-row code {
   font-family: var(--mono);
   font-size: 15px;
@@ -336,7 +324,7 @@ button {
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  background: #3478d4;
+  background: var(--accent);
   color: #fff;
   border: 0;
   border-radius: 8px;
@@ -344,7 +332,7 @@ button {
   cursor: pointer;
   transition: box-shadow 0.2s ease, transform 0.1s ease;
 }
-button:hover { box-shadow: 0 5px 16px rgba(103,168,255,0.25); }
+button:hover { box-shadow: 0 0 18px 2px rgba(255,46,151,0.6); }
 button:active { transform: scale(0.97); }
 button:disabled { opacity: 0.6; cursor: default; }
 button:focus-visible, nav a:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
@@ -357,7 +345,39 @@ footer {
   text-transform: uppercase;
 }
 
-/* Subtle entrance animation: content rises in on load and settles into its normal, fully visible state */
+/* Scanlines over the whole page */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  background: repeating-linear-gradient(to bottom, rgba(255,255,255,0.03) 0 1px, transparent 1px 3px);
+}
+
+/* Sunset backdrop: a retro sun on the horizon, neon glows and a perspective grid that drifts */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 78%, rgba(255,138,61,0.45) 0 14%, transparent 15%),
+    radial-gradient(circle at 15% 15%, rgba(255,46,151,0.22), transparent 42%),
+    radial-gradient(circle at 88% 65%, rgba(25,211,218,0.16), transparent 40%),
+    linear-gradient(rgba(255,46,151,0.12) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(255,46,151,0.12) 1px, transparent 1px) 0 0 / 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 85%);
+  animation: drift 24s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-3%, 2%) scale(1.06); }
+}
+
+/* Entrance animation: content rises in on load and settles into its normal, fully visible state */
 @keyframes rise {
   from { opacity: 0; transform: translateY(18px); }
   to { opacity: 1; transform: none; }
@@ -408,9 +428,9 @@ section h2, .timeline li, .card, .skills div {
     <div class="status"><span class="dot" aria-hidden="true"></span>Open to Help Desk and Desktop Support roles</div>
     <p class="eyebrow">IT support · Orlando, Florida</p>
     <h1>Jo'vontae<br><span>Thompson</span></h1>
-    <p class="lede">I’m an aspiring IT professional with experience in a healthcare environment and hands-on IT support internship experience. I bring a customer-focused approach to troubleshooting, system support, and clear communication, while continuing to build my technical skills through coursework and personal projects.</p>
+    <p class="lede">I keep people and systems running. I started in security at AdventHealth, moved into IT support, and I build my own projects on the side: a Java backend and a FiveM roleplay server.</p>
     <ul class="facts">
-      <li><b>AdventHealth</b><small>Security Officer · Oct 2024 – Oct 2026</small></li>
+      <li><b>AdventHealth</b><small>Security Officer since Oct 2024</small></li>
       <li><b>IT Support Intern</b><small>Jan to May 2026, Orange City</small></li>
       <li><b>Computer Science</b><small>A.S. in progress, AI specialization</small></li>
     </ul>
@@ -424,15 +444,15 @@ section h2, .timeline li, .card, .skills div {
         <div>
           <h3 class="role">IT Support Specialist (Intern)</h3>
           <p class="org">AdventHealth · Orange City, FL</p>
-          <p>Supported users in a healthcare IT environment and gained practical exposure to technical support workflows, systems, and information security.</p>
+          <p>Hands-on support work inside a large healthcare IT environment, learning how staff requests, systems and security fit together.</p>
         </div>
       </li>
       <li>
-        <div class="when">Oct 2024 – Oct 2026</div>
+        <div class="when">Oct 2024 – Present</div>
         <div>
           <h3 class="role">Security Officer</h3>
           <p class="org">AdventHealth · Orange City, FL</p>
-          <p>Maintained a safe healthcare environment through access control, situational awareness, and calm, professional communication in time-sensitive situations.</p>
+          <p>Full-time security role. Responsible for site safety, access and clear communication under pressure, skills that carry over directly to user-facing IT work.</p>
         </div>
       </li>
       <li>
@@ -440,7 +460,7 @@ section h2, .timeline li, .card, .skills div {
         <div>
           <h3 class="role">A.S. Computer Science</h3>
           <p class="org">Daytona State College · AI specialization</p>
-          <p>Pursuing an associate degree with an AI specialization, developing foundational knowledge in programming, computing systems, and artificial intelligence.</p>
+          <p>Building on the hands-on work above with coursework in programming, systems and artificial intelligence.</p>
         </div>
       </li>
     </ol>
@@ -451,12 +471,12 @@ section h2, .timeline li, .card, .skills div {
     <div class="grid">
       <article class="card">
         <h3>Life Hub</h3>
-        <p>A personal productivity platform designed to bring calendars, tasks, school, work, and household planning into one application. Developed with a Java-based backend and relational database.</p>
+        <p>An all-in-one app for calendar, tasks, school, work and family chores in one place. Built as a full backend with a database behind it.</p>
         <div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
       </article>
       <article class="card">
         <h3>The Drop RP</h3>
-        <p>Configured and manage a FiveM roleplay server using txAdmin and the Qbox framework, with a MySQL database managed through MySQL Workbench.</p>
+        <p>My FiveM roleplay server. I run the server through txAdmin on a Qbox framework, with a local MySQL database managed in Workbench.</p>
         <div class="tags"><span>txAdmin</span><span>Qbox</span><span>XAMPP</span><span>MySQL</span></div>
       </article>
     </div>
@@ -490,7 +510,7 @@ section h2, .timeline li, .card, .skills div {
     <h2>Contact</h2>
     <p class="lead">Let's talk about a help desk or desktop support role.</p>
     <div class="copy-row">
-      <a class="email-link" id="addr" href="mailto:jovontaethompson@outlook.com">jovontaethompson@outlook.com</a>
+      <code id="addr">Jovontho@outlook.com</code>
       <button type="button" id="copy">Copy</button>
     </div>
     <p class="lead" style="font-size:18px;margin:24px 0 0;text-transform:none;font-family:var(--text);font-weight:600"><a href="https://github.com/Jovontho" target="_blank" rel="noopener">See my code on GitHub →</a></p>
